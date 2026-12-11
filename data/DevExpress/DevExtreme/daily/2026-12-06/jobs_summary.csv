@@ -1,0 +1,206 @@
+date,workflow name,job name,main success runs,main failure runs,main cancelled runs,main skipped runs,main retries,main min duration,main avg duration,main max duration,pr success runs,pr failure runs,pr cancelled runs,pr skipped runs,pr retries,pr min duration,pr avg duration,pr max duration
+2026-12-06,Send dependabot new vulnerability alerts,Fetch analysis,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0000462962963","0,0000462962963","0,0000462962963"
+2026-12-06,Send dependabot new vulnerability alerts,Send notifications,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0001041666667","0,0001041666667","0,0001041666667"
+2026-12-06,Build and pack DevExtreme npm packages,build,0,0,0,0,0,0,0,0,5,2,1,0,0,"0,0003125","0,005270543981","0,007476851852"
+2026-12-06,Build and pack DevExtreme npm packages,custom_bundles,0,0,0,0,0,0,0,0,5,0,1,2,0,"-0,00001157407407","0,0005295138889","0,0008796296296"
+2026-12-06,CodeQL,Analyze JavaScript,5,0,0,0,0,"0,006770833333","0,009310185185","0,01277777778",1,0,0,0,0,"0,0146875","0,0146875","0,0146875"
+2026-12-06,CodeQL,Fetch analysis,5,0,0,0,0,"0,00002314814815","0,00003240740741","0,0000462962963",1,0,0,0,0,"0,00003472222222","0,00003472222222","0,00003472222222"
+2026-12-06,CodeQL,Send notifications,5,0,0,0,0,"0,00005787037037","0,00006712962963","0,00008101851852",1,0,0,0,0,"0,00006944444444","0,00006944444444","0,00006944444444"
+2026-12-06,CodeQL,Analyze C#,1,0,0,0,0,"0,001342592593","0,001342592593","0,001342592593",0,0,0,0,0,0,0,0
+2026-12-06,CodeQL (scheduler),Run CodeQL workflow (25_1),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00006944444444","0,00006944444444","0,00006944444444"
+2026-12-06,CodeQL (scheduler),Run CodeQL workflow (25_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00008101851852","0,00008101851852","0,00008101851852"
+2026-12-06,CodeQL (scheduler),Run CodeQL workflow (main),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00006944444444","0,00006944444444","0,00006944444444"
+2026-12-06,CodeQL (scheduler),Run CodeQL workflow (24_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00008101851852","0,00008101851852","0,00008101851852"
+2026-12-06,CodeQL (scheduler),Run CodeQL workflow (26_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0001157407407","0,0001157407407","0,0001157407407"
+2026-12-06,CodeQL (scheduler),Run CodeQL workflow (26_1),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00008101851852","0,00008101851852","0,00008101851852"
+2026-12-06,Default Workflow,main,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,003359375","0,005185185185"
+2026-12-06,Demos unit tests,Check if tests should run,0,0,0,0,0,0,0,0,8,0,0,0,0,"0,00002314814815","0,0000390625","0,0000462962963"
+2026-12-06,Demos unit tests,Run unit tests,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0002314814815","0,0006814236111","0,0008680555556"
+2026-12-06,Lint,JS,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,002952835648","0,004293981481"
+2026-12-06,Lint,TS,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,00408275463","0,006354166667"
+2026-12-06,Lint,component_exports,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,0006828703704","0,0009027777778"
+2026-12-06,Lint,texts,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,0007146990741","0,0009259259259"
+2026-12-06,Lint,wrappers,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,0007913773148","0,0009375"
+2026-12-06,Lint,Send notifications,0,0,0,0,0,0,0,0,0,0,1,7,0,0,"-0,000007233796296",0
+2026-12-06,Publishing to GitHub Packages,Build packages,2,0,0,0,0,"0,009502314815","0,01335069444","0,01719907407",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-internal-24.2.19-build-26340-1814),1,0,0,0,0,"0,0009606481481","0,0009606481481","0,0009606481481",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-24.2.19-build-26340-1814),1,0,0,0,0,"0,0008217592593","0,0008217592593","0,0008217592593",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-dist-24.2.19-build-26340-1814),1,0,0,0,0,"0,0009143518519","0,0009143518519","0,0009143518519",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-themebuilder-24.2.19-build-26340-1814),1,0,0,0,0,"0,0008796296296","0,0008796296296","0,0008796296296",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-angular-24.2.19-build-26340-1814),1,0,0,0,0,"0,000787037037","0,000787037037","0,000787037037",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-dist-internal-24.2.19-build-26340-1814),1,0,0,0,0,"0,0009259259259","0,0009259259259","0,0009259259259",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-artifacts-24.2.19-build-26340-1814),1,0,0,0,0,"0,001053240741","0,001053240741","0,001053240741",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-vue-24.2.19-build-26340-1814),1,0,0,0,0,"0,0008449074074","0,0008449074074","0,0008449074074",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-react-24.2.19-build-26340-1814),1,0,0,0,0,"0,0008217592593","0,0008217592593","0,0008217592593",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-monorepo-tools-24.2.19-build-26340-1814),1,0,0,0,0,"0,0009143518519","0,0009143518519","0,0009143518519",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Send notifications,0,0,0,2,0,0,"-0,00001157407407",0,0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-monorepo-tools-25.1.17-build-26340-1814),1,0,0,0,0,"0,0006597222222","0,0006597222222","0,0006597222222",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-internal-25.1.17-build-26340-1814),1,0,0,0,0,"0,0008564814815","0,0008564814815","0,0008564814815",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-vue-25.1.17-build-26340-1814),1,0,0,0,0,"0,0006481481481","0,0006481481481","0,0006481481481",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-artifacts-25.1.17-build-26340-1814),1,0,0,0,0,"0,0008333333333","0,0008333333333","0,0008333333333",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-dist-25.1.17-build-26340-1814),1,0,0,0,0,"0,0008333333333","0,0008333333333","0,0008333333333",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-25.1.17-build-26340-1814),1,0,0,0,0,"0,0008680555556","0,0008680555556","0,0008680555556",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-dist-internal-25.1.17-build-26340-1814),1,0,0,0,0,"0,0006828703704","0,0006828703704","0,0006828703704",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-react-25.1.17-build-26340-1814),1,0,0,0,0,"0,0006481481481","0,0006481481481","0,0006481481481",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-themebuilder-25.1.17-build-26340-1814),1,0,0,0,0,"0,000625","0,000625","0,000625",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages,Publish package (devextreme-angular-25.1.17-build-26340-1814),1,0,0,0,0,"0,000775462963","0,000775462963","0,000775462963",0,0,0,0,0,0,0,0
+2026-12-06,Publishing to GitHub Packages (scheduler),Run Packages Publishing workflow (25_1),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00008101851852","0,00008101851852","0,00008101851852"
+2026-12-06,Publishing to GitHub Packages (scheduler),Run Packages Publishing workflow (24_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00009259259259","0,00009259259259","0,00009259259259"
+2026-12-06,Playgrounds tests,build,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,002439236111","0,003321759259"
+2026-12-06,Playgrounds tests,angular,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,001851851852","0,002081404321","0,002303240741"
+2026-12-06,Playgrounds tests,react,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,001273148148","0,001354166667","0,001446759259"
+2026-12-06,Playgrounds tests,vue,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,00125","0,001323302469","0,001435185185"
+2026-12-06,Playgrounds tests,matrix.ARGS.platform,0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,00001157407407",0
+2026-12-06,Playwright tests,Check if tests should run,0,0,0,0,0,0,0,0,10,0,0,0,2,"0,0001388888889","0,000181712963","0,0001967592593"
+2026-12-06,Playwright tests,Determine Playwright matrix,0,0,0,0,0,0,0,0,10,0,0,0,2,"0,00002314814815","0,00003587962963","0,0000462962963"
+2026-12-06,Playwright tests,Build DevExtreme,0,0,0,0,0,0,0,0,8,1,1,0,2,"0,00009259259259","0,002515046296","0,003576388889"
+2026-12-06,Playwright tests,cardView - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,003310185185","0,003781828704","0,004513888889"
+2026-12-06,Playwright tests,material - compact,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,001006944444","0,001076388889","0,001203703704"
+2026-12-06,Playwright tests,editors - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,003611111111","0,004036458333","0,004722222222"
+2026-12-06,Playwright tests,generic,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,001527777778","0,001672453704","0,001840277778"
+2026-12-06,Playwright tests,common - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,00287037037","0,00322337963","0,003472222222"
+2026-12-06,Playwright tests,dataGrid (4/4) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,003194444444","0,003764467593","0,004108796296"
+2026-12-06,Playwright tests,cardView - fluent-next,0,0,0,0,0,0,0,0,6,1,0,0,2,"0,003564814815","0,004469246032","0,008344907407"
+2026-12-06,Playwright tests,dataGrid (3/4) - fluent,0,0,0,0,0,0,0,0,7,1,0,0,2,"0,003414351852","0,004285300926","0,008344907407"
+2026-12-06,Playwright tests,dataGrid (2/4) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,003356481481","0,003757233796","0,004594907407"
+2026-12-06,Playwright tests,scheduler / common (3/3) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,003206018519","0,003407738095","0,003657407407"
+2026-12-06,Playwright tests,navigation - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,00306712963","0,00341724537","0,003993055556"
+2026-12-06,Playwright tests,dataGrid (1/4) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,00337962963","0,003884548611","0,004456018519"
+2026-12-06,Playwright tests,dataGrid (3/4) - fluent-next,0,0,0,0,0,0,0,0,5,2,0,0,2,"0,002465277778","0,004065806878","0,007638888889"
+2026-12-06,Playwright tests,material,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,001168981481","0,001331018519","0,001458333333"
+2026-12-06,Playwright tests,accessibility - fluent,0,0,0,0,0,0,0,0,7,1,0,0,2,"0,003680555556","0,004639756944","0,008333333333"
+2026-12-06,Playwright tests,dataGrid (2/4) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,003402777778","0,003839285714","0,004282407407"
+2026-12-06,Playwright tests,common - fluent-next,0,0,0,0,0,0,0,0,6,1,0,0,2,"0,003564814815","0,00447255291","0,008344907407"
+2026-12-06,Playwright tests,dataGrid (4/4) - fluent-next,0,0,0,0,0,0,0,0,6,1,0,0,2,"0,002326388889","0,003933531746","0,007650462963"
+2026-12-06,Playwright tests,scheduler / common (3/3) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,002094907407","0,003255208333","0,004050925926"
+2026-12-06,Playwright tests,scheduler / common (1/3) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,003032407407","0,003572048611","0,004270833333"
+2026-12-06,Playwright tests,scheduler / timezones (Europe/Berlin) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,001412037037","0,001560846561","0,001689814815"
+2026-12-06,Playwright tests,scheduler / common (2/3) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,003148148148","0,004089988426","0,005960648148"
+2026-12-06,Playwright tests,editors - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,003703703704","0,004849537037","0,005381944444"
+2026-12-06,Playwright tests,scheduler / timezones (America/Los_Angeles) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,001261574074","0,001374421296","0,0015625"
+2026-12-06,Playwright tests,scheduler / common (1/3) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,003298611111","0,003786375661","0,004178240741"
+2026-12-06,Playwright tests,scheduler / timezones (America/Los_Angeles) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,001284722222","0,00136739418","0,001435185185"
+2026-12-06,Playwright tests,scheduler / common (2/3) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,002418981481","0,003197751323","0,003946759259"
+2026-12-06,Playwright tests,dataGrid (1/4) - fluent-next,0,0,0,0,0,0,0,0,6,1,0,0,2,"0,003483796296","0,004267526455","0,007638888889"
+2026-12-06,Playwright tests,scheduler / viewOffset (1/2) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,002974537037","0,003198784722","0,003831018519"
+2026-12-06,Playwright tests,scheduler / timezones (Europe/Berlin) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,001365740741","0,001480034722","0,00162037037"
+2026-12-06,Playwright tests,accessibility - fluent-next,0,0,0,0,0,0,0,0,6,1,0,0,2,"0,003020833333","0,004021164021","0,008333333333"
+2026-12-06,Playwright tests,scheduler / viewOffset (2/2) - fluent,0,0,0,0,0,0,0,0,8,0,0,0,2,"0,002800925926","0,003094618056","0,003946759259"
+2026-12-06,Playwright tests,navigation - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,003020833333","0,003326719577","0,003668981481"
+2026-12-06,Playwright tests,scheduler / viewOffset (2/2) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,002199074074","0,003272156085","0,004282407407"
+2026-12-06,Playwright tests,scheduler / viewOffset (1/2) - fluent-next,0,0,0,0,0,0,0,0,7,0,0,0,2,"0,003611111111","0,00365244709","0,003738425926"
+2026-12-06,Playwright tests,merge-artifacts,0,0,0,0,0,0,0,0,10,0,0,0,2,"0,00003472222222","0,0002280092593","0,000775462963"
+2026-12-06,Playwright tests,${{ matrix.name }}${{ ((!matrix.theme && ' - fluent') || '') }},0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,00001157407407",0
+2026-12-06,pnpm store cache,Save pnpm store (ubuntu-latest),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0003009259259","0,0003009259259","0,0003009259259"
+2026-12-06,pnpm store cache,Save pnpm store (devextreme-shr2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,001458333333","0,001458333333","0,001458333333"
+2026-12-06,PR #36838: Grids: fix the Ctrl+End focus events order right after a resize and the T1207467 Tab test flakes,Remove storybook,0,0,0,0,0,0,0,0,0,0,0,2,0,0,"-0,0001041666667",0
+2026-12-06,PR #36838: Grids: fix the Ctrl+End focus events order right after a resize and the T1207467 Tab test flakes,Build & Deploy,0,0,0,0,0,0,0,0,0,0,0,2,0,0,"-0,0001099537037",0
+2026-12-06,PR #36832: CI: save the Build all nx cache from main and cache the wrapper packs,Remove storybook,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
+2026-12-06,PR #36832: CI: save the Build all nx cache from main and cache the wrapper packs,Build & Deploy,0,0,0,0,0,0,0,0,0,0,0,2,0,0,"-0,00004050925926",0
+2026-12-06,PR #36837: Viz: remove the file-level disables of the warn-level lint rules,Remove storybook,0,0,0,0,0,0,0,0,0,0,0,3,0,0,"-0,00006172839506",0
+2026-12-06,PR #36837: Viz: remove the file-level disables of the warn-level lint rules,Build & Deploy,0,0,0,0,0,0,0,0,0,0,0,3,0,0,"-0,00006172839506",0
+2026-12-06,PR #36835: Viz: remove the file-level disables of the warn-level lint rules,Remove storybook,0,0,0,0,0,0,0,0,0,0,0,2,0,0,"-0,0000462962963",0
+2026-12-06,PR #36835: Viz: remove the file-level disables of the warn-level lint rules,Build & Deploy,0,0,0,0,0,0,0,0,0,0,0,2,0,0,"-0,00004050925926",0
+2026-12-06,PR #36834: Bump glob from 7.2.3 to 15.0.0,Remove storybook,0,0,0,0,0,0,0,0,0,0,0,4,0,0,"-0,00003761574074",0
+2026-12-06,PR #36834: Bump glob from 7.2.3 to 15.0.0,Build & Deploy,0,0,0,0,0,0,0,0,0,0,0,4,0,0,"-0,00002604166667",0
+2026-12-06,PR #36833: Bump minimatch from 11.0.8 to 11.0.10,Build & Deploy,0,0,0,0,0,0,0,0,0,0,0,3,0,0,"-0,00005787037037",0
+2026-12-06,PR #36833: Bump minimatch from 11.0.8 to 11.0.10,Remove storybook,0,0,0,0,0,0,0,0,0,0,0,3,0,0,"-0,00007716049383",0
+2026-12-06,QUnit tests,Check if all tests should run,0,0,0,0,0,0,0,0,8,0,0,0,0,"0,00002314814815","0,0000318287037","0,0000462962963"
+2026-12-06,QUnit tests,Build,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,001730324074","0,002523148148"
+2026-12-06,QUnit tests,Constel ui.editors,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002696759259","0,00293595679","0,003402777778"
+2026-12-06,QUnit tests,Constel ui.scheduler,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002685185185","0,002856867284","0,003113425926"
+2026-12-06,QUnit tests,Constel ui.widgets-no-csp,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002974537037","0,003510802469","0,004351851852"
+2026-12-06,QUnit tests,ui.scheduler-jquery,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002777777778","0,003153935185","0,003530092593"
+2026-12-06,QUnit tests,Constel misc,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,001921296296","0,002077546296","0,002222222222"
+2026-12-06,QUnit tests,ui.widgets-shadow-dom,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,003587962963","0,003987268519","0,004664351852"
+2026-12-06,QUnit tests,Constel ui,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,00212962963","0,002424768519","0,002638888889"
+2026-12-06,QUnit tests,Constel ui.scheduler-US/Pacific,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002708333333","0,003032407407","0,003611111111"
+2026-12-06,QUnit tests,ui-shadow-dom,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,00212962963","0,002486496914","0,002916666667"
+2026-12-06,QUnit tests,Constel misc-no-csp,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002002314815","0,002108410494","0,002314814815"
+2026-12-06,QUnit tests,ui.editors-jquery,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002951388889","0,003130787037","0,003368055556"
+2026-12-06,QUnit tests,ui.widgets-jquery,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,003761574074","0,004010416667","0,004386574074"
+2026-12-06,QUnit tests,Constel ui.grid,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,003414351852","0,003842592593","0,004398148148"
+2026-12-06,QUnit tests,ui.grid-shadow-dom,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,003425925926","0,003736496914","0,004224537037"
+2026-12-06,QUnit tests,ui.grid-jquery,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,003564814815","0,003925540123","0,004467592593"
+2026-12-06,QUnit tests,ui.editors-shadow-dom,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,003020833333","0,00331404321","0,00375"
+2026-12-06,QUnit tests,ui.scheduler-shadow-dom,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002696759259","0,002918595679","0,003414351852"
+2026-12-06,QUnit tests,ui-jquery,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002175925926","0,002418981481","0,002766203704"
+2026-12-06,QUnit tests,Send notifications,0,0,0,0,0,0,0,0,0,0,1,7,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,QUnit tests,${{ matrix.constel }}-${{ matrix.mode }},0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,QUnit tests,"Constel ${{ matrix.CONSTEL }}${{ (((matrix.TIMEZONE != '') && format('-{0}', matrix.TIMEZONE)) || '') }}${{ (((matrix.CSP == 'false') && '-no-csp') || '') }}",0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,Jest tests,jest-tests,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,004719328704","0,006435185185"
+2026-12-06,Jest tests,Send notifications,0,0,0,0,0,0,0,0,0,0,1,7,0,"-0,00001157407407","-0,000007233796296",0
+2026-12-06,Repository Check,Collect flaky reports,0,0,0,0,0,0,0,0,4,0,0,0,0,"0,001041666667","0,001247106481","0,001631944444"
+2026-12-06,Repository Check,Invoke / Repository Check,0,0,0,0,0,0,0,0,4,0,0,0,0,"0,000787037037","0,0008304398148","0,0009027777778"
+2026-12-06,Styles tests,Tests,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,001653645833","0,002581018519"
+2026-12-06,Styles tests,Send notifications,0,0,0,0,0,0,0,0,0,0,1,7,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,TestCafe tests,Check if tests should run,0,0,0,0,0,0,0,0,8,0,0,0,0,"0,000162037037","0,000189525463","0,0002083333333"
+2026-12-06,TestCafe tests,merge-artifacts,0,0,0,0,0,0,0,0,8,0,0,0,0,"0,00003472222222","0,00004774305556","0,00005787037037"
+2026-12-06,TestCafe tests,Build DevExtreme,0,0,0,0,0,0,0,0,0,0,0,8,0,0,"-0,000007233796296",0
+2026-12-06,TestCafe tests,Check if quarantine should run,0,0,0,0,0,0,0,0,0,0,0,8,0,0,"-0,000002893518519",0
+2026-12-06,TestCafe tests,Determine TestCafe matrix,0,0,0,0,0,0,0,0,0,0,0,8,0,0,"-0,000005787037037",0
+2026-12-06,TestCafe tests,quarantine,0,0,0,0,0,0,0,0,0,0,0,8,0,0,"-0,000004340277778",0
+2026-12-06,TestCafe tests,${{ matrix.name }}${{ ((!matrix.theme && ' - fluent') || '') }},0,0,0,0,0,0,0,0,0,0,0,8,0,0,"-0,000004340277778",0
+2026-12-06,TestCafe tests,Send notifications,0,0,0,0,0,0,0,0,0,0,0,8,0,0,"-0,000002893518519",0
+2026-12-06,Themebuilder and Styles tests,test,0,0,0,0,0,0,0,0,5,2,1,0,0,"0,0003125","0,001782407407","0,002731481481"
+2026-12-06,Themebuilder and Styles tests,Send notifications,0,0,0,0,0,0,0,0,0,0,1,7,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,TS Declarations,validate-declarations,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,0008188657407","0,001076388889"
+2026-12-06,TS Declarations,check-ts-bundle,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,0007349537037","0,0008680555556"
+2026-12-06,TS Declarations,Send notifications,0,0,0,0,0,0,0,0,0,0,1,7,0,"-0,00001157407407","-0,000007233796296",0
+2026-12-06,Demos Visual Tests,Check if tests should run,0,0,0,0,0,0,0,0,8,0,0,0,0,"0,00003472222222","0,00005063657407","0,00008101851852"
+2026-12-06,Demos Visual Tests,Build DevExtreme,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0002199074074","0,004178240741","0,006435185185"
+2026-12-06,Demos Visual Tests,"Check TS, lint and generated demos",0,0,0,0,0,0,0,0,5,0,1,2,0,"-0,00001157407407","0,004693287037","0,008958333333"
+2026-12-06,Demos Visual Tests,Build demos,0,0,0,0,0,0,0,0,5,0,1,2,0,"-0,00001157407407","0,0007783564815","0,001319444444"
+2026-12-06,Demos Visual Tests,jquery(3/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002256944444","0,002484567901","0,002731481481"
+2026-12-06,Demos Visual Tests,jquery(1/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002280092593","0,002544367284","0,002789351852"
+2026-12-06,Demos Visual Tests,jquery(1/3)-screenshots-material.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002256944444","0,002355324074","0,002453703704"
+2026-12-06,Demos Visual Tests,jquery-accessibility-fluent.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002766203704","0,003580246914","0,004270833333"
+2026-12-06,Demos Visual Tests,jquery-accessibility-material.blue.dark,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,003634259259","0,004081018519","0,004652777778"
+2026-12-06,Demos Visual Tests,jquery-accessibility-material.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,00349537037","0,004039351852","0,005173611111"
+2026-12-06,Demos Visual Tests,jquery(2/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002314814815","0,002643518519","0,003113425926"
+2026-12-06,Demos Visual Tests,jquery(3/3)-screenshots-material.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002326388889","0,002658179012","0,003206018519"
+2026-12-06,Demos Visual Tests,jquery(1/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002372685185","0,00274537037","0,002986111111"
+2026-12-06,Demos Visual Tests,jquery(2/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002349537037","0,002596450617","0,002997685185"
+2026-12-06,Demos Visual Tests,jquery-accessibility-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,003414351852","0,004053240741","0,004328703704"
+2026-12-06,Demos Visual Tests,jquery(3/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002268518519","0,002548611111","0,00275462963"
+2026-12-06,Demos Visual Tests,jquery-accessibility-fluent-next.blue.dark,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,003125","0,003497685185","0,003877314815"
+2026-12-06,Demos Visual Tests,jquery-accessibility-fluent.blue.dark,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,00349537037","0,004020833333","0,00474537037"
+2026-12-06,Demos Visual Tests,jquery(2/3)-screenshots-material.blue.light,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002430555556","0,002606095679","0,002962962963"
+2026-12-06,Demos Visual Tests,react(3/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002395833333","0,00262962963","0,003090277778"
+2026-12-06,Demos Visual Tests,react(2/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002361111111","0,002564814815","0,002847222222"
+2026-12-06,Demos Visual Tests,vue(3/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002592592593","0,002733796296","0,00287037037"
+2026-12-06,Demos Visual Tests,react(2/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002430555556","0,002666666667","0,003217592593"
+2026-12-06,Demos Visual Tests,react(3/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002372685185","0,002590277778","0,002835648148"
+2026-12-06,Demos Visual Tests,react(1/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002337962963","0,002506944444","0,002662037037"
+2026-12-06,Demos Visual Tests,vue(2/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002627314815","0,002798611111","0,003043981481"
+2026-12-06,Demos Visual Tests,angular(1/4)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002268518519","0,002472222222","0,002638888889"
+2026-12-06,Demos Visual Tests,vue(2/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002662037037","0,002756944444","0,002858796296"
+2026-12-06,Demos Visual Tests,angular(4/4)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002291666667","0,002363425926","0,002523148148"
+2026-12-06,Demos Visual Tests,angular(3/4)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002372685185","0,002497685185","0,002685185185"
+2026-12-06,Demos Visual Tests,vue(1/3)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002534722222","0,002849537037","0,003333333333"
+2026-12-06,Demos Visual Tests,angular(3/4)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002349537037","0,002594907407","0,003206018519"
+2026-12-06,Demos Visual Tests,angular(4/4)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002268518519","0,002412037037","0,002662037037"
+2026-12-06,Demos Visual Tests,vue(1/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002534722222","0,002594907407","0,002777777778"
+2026-12-06,Demos Visual Tests,angular(1/4)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,0021875","0,00275462963","0,004270833333"
+2026-12-06,Demos Visual Tests,angular(2/4)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,0021875","0,002337962963","0,002650462963"
+2026-12-06,Demos Visual Tests,react(1/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,001655092593","0,002435185185","0,003113425926"
+2026-12-06,Demos Visual Tests,angular(2/4)-screenshots-fluent-next.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,002233796296","0,002858796296","0,003321759259"
+2026-12-06,Demos Visual Tests,vue(3/3)-screenshots-fluent.blue.light,0,0,0,0,0,0,0,0,5,0,0,0,0,"0,00255787037","0,002782407407","0,003344907407"
+2026-12-06,Demos Visual Tests,merge-artifacts,0,0,0,0,0,0,0,0,7,0,1,0,0,0,"0,00005787037037","0,00009259259259"
+2026-12-06,Demos Visual Tests,${{ matrix.CONSTEL }}-${{ matrix.STRATEGY }}-${{ matrix.THEME }},0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,Demos Visual Tests,${{ matrix.CONSTEL }}-screenshots-${{ matrix.THEME }},0,0,0,0,0,0,0,0,0,0,1,3,0,0,0,0
+2026-12-06,Demos Visual Tests,Get changed demos,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0001851851852","0,0001851851852","0,0001851851852"
+2026-12-06,Demos Visual Tests,Determine scope for framework tests,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00003472222222","0,00003472222222","0,00003472222222"
+2026-12-06,Demos Visual Tests,Determine jQuery test matrix,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00002314814815","0,00002314814815","0,00002314814815"
+2026-12-06,Demos Visual Tests,Check generated demos (changed only),0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+2026-12-06,Wrappers Tests,build,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,002575231481","0,003564814815"
+2026-12-06,Wrappers Tests,test (vue),0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002986111111","0,003207947531","0,003541666667"
+2026-12-06,Wrappers Tests,test (angular),0,0,0,0,0,0,0,0,6,0,0,0,0,"0,006319444444","0,006763117284","0,007662037037"
+2026-12-06,Wrappers Tests,test (react),0,0,0,0,0,0,0,0,6,0,0,0,0,"0,002881944444","0,003167438272","0,003402777778"
+2026-12-06,Wrappers Tests,test,0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,000005787037037",0
+2026-12-06,Wrappers Tests,check-regenerate,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,001168981481","0,001168981481","0,001168981481"
+2026-12-06,Wrappers E2E Tests,Build DevExtreme and Wrappers,0,0,0,0,0,0,0,0,6,1,1,0,0,"0,0003125","0,004686053241","0,007233796296"
+2026-12-06,Wrappers E2E Tests,Test angular,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,0007291666667","0,0008217592593","0,0008564814815"
+2026-12-06,Wrappers E2E Tests,Test react19,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,0008333333333","0,0009124228395","0,0009837962963"
+2026-12-06,Wrappers E2E Tests,Test vue3,0,0,0,0,0,0,0,0,6,0,0,0,0,"0,0006597222222","0,0008950617284","0,001018518519"
+2026-12-06,Wrappers E2E Tests,Test ${{ matrix.framework }},0,0,0,0,0,0,0,0,0,0,1,1,0,"-0,00001157407407","-0,00001157407407",0
