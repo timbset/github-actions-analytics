@@ -1,0 +1,11 @@
+created at,id,run id,run attempt,workflow name,name,head branch,conclusion,step,html url
+"25.12.26, 10:45:51",160053577726,51772093012,1,Playgrounds tests,vue,gh-readonly-queue/main/pr-37197-2fd222c6ba2d4c94c76930a222d160b2e4b4c649,cancelled,Get sources,https://github.com/DevExpress/DevExtreme/actions/runs/51772093012/job/160053577726
+"25.12.26, 13:55:59",160127217969,51795249389,1,Playwright tests,grids (2/2) - fluent,T1339832-toolbar-tab-stop-hidden-item,cancelled,Run Playwright tests,https://github.com/DevExpress/DevExtreme/actions/runs/51795249389/job/160127217969
+"25.12.26, 14:17:04",160135481922,51795249389,1,Playwright tests,Playwright tests,T1339832-toolbar-tab-stop-hidden-item,failure,Fail if a job failed or was cancelled,https://github.com/DevExpress/DevExtreme/actions/runs/51795249389/job/160135481922
+"25.12.26, 13:16:46",160112058853,51790906061,1,Playwright tests,Build DevExtreme,26_2,cancelled,Get sources,https://github.com/DevExpress/DevExtreme/actions/runs/51790906061/job/160112058853
+"25.12.26, 13:31:01",160117610920,51790906061,1,Playwright tests,Playwright tests,26_2,failure,Fail if a job failed or was cancelled,https://github.com/DevExpress/DevExtreme/actions/runs/51790906061/job/160117610920
+"25.12.26, 10:14:26",160040988139,51768115282,1,Playwright tests,"common, editors, navigation (2/2) - fluent-next",T1339933_focus_main,failure,Run Playwright tests,https://github.com/DevExpress/DevExtreme/actions/runs/51768115282/job/160040988139
+"25.12.26, 10:20:27",160043422928,51768115282,1,Playwright tests,Playwright tests,T1339933_focus_main,failure,Fail if a job failed or was cancelled,https://github.com/DevExpress/DevExtreme/actions/runs/51768115282/job/160043422928
+"25.12.26, 11:40:24",160074859088,51778878901,1,QUnit tests,Constel ui.grid,T1339832-toolbar-tab-stop-hidden-item,cancelled,Get sources,https://github.com/DevExpress/DevExtreme/actions/runs/51778878901/job/160074859088
+"25.12.26, 13:55:43",160127114650,51795252652,1,Wrappers Tests,test (angular),T1339832-toolbar-tab-stop-hidden-item-26_2,failure,Test angular,https://github.com/DevExpress/DevExtreme/actions/runs/51795252652/job/160127114650
+"25.12.26, 12:36:11",160096335757,51785306577,1,Wrappers E2E Tests,Test angular,T1339933_focus_main,cancelled,Get sources,https://github.com/DevExpress/DevExtreme/actions/runs/51785306577/job/160096335757
