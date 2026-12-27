@@ -635,4 +635,3 @@ created at,id,run id,run attempt,workflow name,name,head branch,conclusion,step,
 "21.12.26, 13:25:27",156807705005,50809832980,1,Wrappers E2E Tests,Test angular,27_1_popup_focus_zindex_modal-26_1,failure,Upload test report on failure,https://github.com/DevExpress/DevExtreme/actions/runs/50809832980/job/156807705005
 "21.12.26, 12:45:27",156783640782,50803602841,1,Wrappers E2E Tests,Build DevExtreme and Wrappers,main_popservice_inputs,cancelled,,https://github.com/DevExpress/DevExtreme/actions/runs/50803602841/job/156783640782
 "21.12.26, 12:45:37",156783736631,50803602841,1,Wrappers E2E Tests,Test ${{ matrix.framework }},main_popservice_inputs,cancelled,,https://github.com/DevExpress/DevExtreme/actions/runs/50803602841/job/156783736631
-"19.12.26, 14:05:27",155810778945,50496282718,1,QUnit tests,ui.widgets-jquery,chore/react-remove-prop-types,failure,,https://github.com/DevExpress/DevExtreme/actions/runs/50496282718/job/155810778945

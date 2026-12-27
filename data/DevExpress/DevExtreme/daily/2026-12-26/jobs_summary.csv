@@ -1,0 +1,42 @@
+date,workflow name,job name,main success runs,main failure runs,main cancelled runs,main skipped runs,main retries,main min duration,main avg duration,main max duration,pr success runs,pr failure runs,pr cancelled runs,pr skipped runs,pr retries,pr min duration,pr avg duration,pr max duration
+2026-12-26,Send dependabot new vulnerability alerts,Fetch analysis,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0000462962963","0,0000462962963","0,0000462962963"
+2026-12-26,Send dependabot new vulnerability alerts,Send notifications,0,0,0,0,0,0,0,0,1,0,0,0,0,"0,000162037037","0,000162037037","0,000162037037"
+2026-12-26,CodeQL,Analyze C#,1,0,0,0,0,"0,00130787037","0,00130787037","0,00130787037",0,0,0,0,0,0,0,0
+2026-12-26,CodeQL,Analyze JavaScript,5,0,0,0,0,"0,007650462963","0,01044675926","0,01296296296",1,0,0,0,0,"0,01342592593","0,01342592593","0,01342592593"
+2026-12-26,CodeQL,Fetch analysis,5,0,0,0,0,"0,00002314814815","0,00003935185185","0,00005787037037",1,0,0,0,0,"0,00002314814815","0,00002314814815","0,00002314814815"
+2026-12-26,CodeQL,Send notifications,5,0,0,0,0,"0,00003472222222","0,00005092592593","0,00005787037037",1,0,0,0,0,"0,0000462962963","0,0000462962963","0,0000462962963"
+2026-12-26,CodeQL (scheduler),Run CodeQL workflow (25_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00006944444444","0,00006944444444","0,00006944444444"
+2026-12-26,CodeQL (scheduler),Run CodeQL workflow (26_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00009259259259","0,00009259259259","0,00009259259259"
+2026-12-26,CodeQL (scheduler),Run CodeQL workflow (main),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00008101851852","0,00008101851852","0,00008101851852"
+2026-12-26,CodeQL (scheduler),Run CodeQL workflow (25_1),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00006944444444","0,00006944444444","0,00006944444444"
+2026-12-26,CodeQL (scheduler),Run CodeQL workflow (24_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0001041666667","0,0001041666667","0,0001041666667"
+2026-12-26,CodeQL (scheduler),Run CodeQL workflow (26_1),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00009259259259","0,00009259259259","0,00009259259259"
+2026-12-26,Lost runner rerun,Rerun lost runner jobs,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"-0,00001157407407",0
+2026-12-26,Publishing to GitHub Packages,Build packages,2,0,0,0,0,"0,01238425926","0,01420717593","0,01603009259",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-artifacts-25.1.17-build-26360-1814),1,0,0,0,0,"0,0008333333333","0,0008333333333","0,0008333333333",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-themebuilder-25.1.17-build-26360-1814),1,0,0,0,0,"0,0008101851852","0,0008101851852","0,0008101851852",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-angular-25.1.17-build-26360-1814),1,0,0,0,0,"0,000787037037","0,000787037037","0,000787037037",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-dist-25.1.17-build-26360-1814),1,0,0,0,0,"0,0006018518519","0,0006018518519","0,0006018518519",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-monorepo-tools-25.1.17-build-26360-1814),1,0,0,0,0,"0,0005902777778","0,0005902777778","0,0005902777778",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-internal-25.1.17-build-26360-1814),1,0,0,0,0,"0,0008449074074","0,0008449074074","0,0008449074074",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-dist-internal-25.1.17-build-26360-1814),1,0,0,0,0,"0,0006365740741","0,0006365740741","0,0006365740741",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-25.1.17-build-26360-1814),1,0,0,0,0,"0,0008912037037","0,0008912037037","0,0008912037037",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-react-25.1.17-build-26360-1814),1,0,0,0,0,"0,0007291666667","0,0007291666667","0,0007291666667",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-vue-25.1.17-build-26360-1814),1,0,0,0,0,"0,0006134259259","0,0006134259259","0,0006134259259",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Send notifications,0,0,0,2,0,0,"-0,000005787037037",0,0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-dist-internal-24.2.19-build-26360-1814),1,0,0,0,0,"0,0009375","0,0009375","0,0009375",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-angular-24.2.19-build-26360-1814),1,0,0,0,0,"0,0008564814815","0,0008564814815","0,0008564814815",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-internal-24.2.19-build-26360-1814),1,0,0,0,0,"0,0008680555556","0,0008680555556","0,0008680555556",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-24.2.19-build-26360-1814),1,0,0,0,0,"0,0009606481481","0,0009606481481","0,0009606481481",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-dist-24.2.19-build-26360-1814),1,0,0,0,0,"0,0009606481481","0,0009606481481","0,0009606481481",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-vue-24.2.19-build-26360-1814),1,0,0,0,0,"0,0008796296296","0,0008796296296","0,0008796296296",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-artifacts-24.2.19-build-26360-1814),1,0,0,0,0,"0,0009606481481","0,0009606481481","0,0009606481481",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-monorepo-tools-24.2.19-build-26360-1814),1,0,0,0,0,"0,0008796296296","0,0008796296296","0,0008796296296",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-react-24.2.19-build-26360-1814),1,0,0,0,0,"0,0008217592593","0,0008217592593","0,0008217592593",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages,Publish package (devextreme-themebuilder-24.2.19-build-26360-1814),1,0,0,0,0,"0,0009490740741","0,0009490740741","0,0009490740741",0,0,0,0,0,0,0,0
+2026-12-26,Publishing to GitHub Packages (scheduler),Run Packages Publishing workflow (24_2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,00006944444444","0,00006944444444","0,00006944444444"
+2026-12-26,Publishing to GitHub Packages (scheduler),Run Packages Publishing workflow (25_1),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0001041666667","0,0001041666667","0,0001041666667"
+2026-12-26,pnpm store cache,Save pnpm store (devextreme-shr2),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0002430555556","0,0002430555556","0,0002430555556"
+2026-12-26,pnpm store cache,Save pnpm store (ubuntu-latest),0,0,0,0,0,0,0,0,1,0,0,0,0,"0,0003009259259","0,0003009259259","0,0003009259259"
+2026-12-26,Repository Check,Collect flaky reports,0,0,0,0,0,0,0,0,4,0,0,0,0,"0,001099537037","0,001316550926","0,001747685185"
+2026-12-26,Repository Check,Invoke / Repository Check,0,0,0,0,0,0,0,0,4,0,0,0,0,"0,0006944444444","0,0007523148148","0,0008217592593"
